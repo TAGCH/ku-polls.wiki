@@ -1,14 +1,14 @@
-**Brief Description**
+## Brief Description
 
 This project will produce a web application for conducting and managing polls. The application will allow users to view, vote on, and see results for polls. It will include features such as vote tracking, result visualization, and authentication. For detailed requirements and vision, refer to the Requirements & Vision documents.
 
-**Software Process**
+## Software Process
 
 * **Process**: Iterative & Incremental
 * **Iterations Duration**: Each iteration lasts one week.
 * **Management of Work Products**: Use Git and GitHub Flow for version control, task management, and issue tracking.
 
-**Quality Assurance Plan**
+## Quality Assurance Plan
 
 * **Testing**: Unit tests will be used to ensure the functionality of individual components, including methods for publication status and voting permissions.
 * **Review**: Code reviews will be conducted at the end of each iteration to ensure code quality and adherence to requirements.
@@ -42,19 +42,15 @@ This project will produce a web application for conducting and managing polls. T
 |                | Review and cleanup all code.         |
 
 ## Milestones
-| Iteration                             | Milestones       |
-|:--------------------------------------:|--------------------|
-|   1         | Application displays a list of active polls and allows voting on each poll.           |
-|            | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.         |
-|   2         | Application displays a ending date for voting.           |
-|            | Application allow the visitor view the results without voting.         |
-|            | Application allow the visitor to go back to list of polls.           |
-|   3        | Application can login, logout and signup.         |
-|            | Application allow the user vote only 1 vote per poll.          |
-|            | Application allow the user see the previously vote.         |
-|            | Make the better UI graphic.         |
 
-**Technology and Tools**
+| **Iteration** | **Milestones**                                                                                     |
+|---------------|---------------------------------------------------------------------------------------------------|
+| 1             | - Display active polls and allow voting.<br> - Show total votes and ensure persistence across restarts. |
+| 2             | - Display poll end dates.<br> - Allow result viewing without voting.<br> - Enable navigation back to the poll list. |
+| 3             | - Implement user login, logout, and signup.<br> - Ensure one vote per poll and display previous votes.<br> - Improve UI graphics. |
+| 4             | - Provide initial data fixtures and installation instructions.<br> - Final review and code cleanup. |
+
+## Technology and Tools
 
 * **Programming Language**: Python
 * **Web Framework**: Django
