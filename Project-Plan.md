@@ -1,7 +1,17 @@
-## Process
-The application will be implemented in 4 iterations. Each iteration has a duration of one week.
+**Brief Description**
 
-At the start of each iteration, the project pland and project requirements are reviewed and updated as necessary, and an iteration plan is created. A task board and issues are used to record and track work and defects.
+This project will produce a web application for conducting and managing polls. The application will allow users to view, vote on, and see results for polls. It will include features such as vote tracking, result visualization, and authentication. For detailed requirements and vision, refer to the Requirements & Vision documents.
+
+**Software Process**
+
+* **Process**: Iterative & Incremental
+* **Iterations Duration**: Each iteration lasts one week.
+* **Management of Work Products**: Use Git and GitHub Flow for version control, task management, and issue tracking.
+
+**Quality Assurance Plan**
+
+* **Testing**: Unit tests will be used to ensure the functionality of individual components, including methods for publication status and voting permissions.
+* **Review**: Code reviews will be conducted at the end of each iteration to ensure code quality and adherence to requirements.
 
 ## Timeline
 | Iteration                             | Features       |
@@ -44,10 +54,14 @@ At the start of each iteration, the project pland and project requirements are r
 |            | Application allow the user see the previously vote.         |
 |            | Make the better UI graphic.         |
 
-## Technology and Tools
-* Python programming language to implement the application.
-* Django web framework.
-* Github for source code repository, issue tracking, and automatic testing.
-* Github Wiki for project documents.
-* Github Project for backlog, task planning, and task boards iteration work management.
-* `vim` for coding.
+**Technology and Tools**
+
+* **Programming Language**: Python
+* **Web Framework**: Django
+* **Version Control**: Git and GitHub for source code repository, issue tracking, and automatic testing.
+* **Documentation**: GitHub Wiki for project documents.
+* **Project Management**: GitHub Project for backlog, task planning, and iteration work management.
+* **Code Editor**: Vim
+* **Testing Framework**: `unittest` for unit testing.
+* **Database**: Django's built-in database system (or specify another if applicable).
+* **Web Server**: Django's built-in development server (or specify another if applicable).
