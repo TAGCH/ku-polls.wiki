@@ -8,6 +8,22 @@ This project will produce a web application for conducting and managing polls. T
 * **Iterations Duration**: Each iteration lasts one week.
 * **Management of Work Products**: Use Git and GitHub Flow for version control, task management, and issue tracking.
 
+## Development Process
+
+Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+
+## Project Documents
+
+Project documents and technical documents are stored in the project wiki on Github.
+
+Project documents include:
+- [[Project Plan]]
+- [[Requirements]]
+- [[Vision and Scope]] statement
+- Iteration Plan for each iteration
+- Summary of Retrospectives
+- Software design documents
+
 ## Quality Assurance Plan
 
 * **Testing**: Unit tests will be used to ensure the functionality of individual components, including methods for publication status and voting permissions.
