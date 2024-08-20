@@ -24,6 +24,10 @@ Project documents include:
 - Summary of Retrospectives
 - Software design documents
 
+Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
+
+Github issue tracker is used to record defects and other issues. 
+
 ## Quality Assurance Plan
 
 * **Testing**: Unit tests will be used to ensure the functionality of individual components, including methods for publication status and voting permissions.
