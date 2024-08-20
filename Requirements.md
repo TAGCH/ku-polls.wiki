@@ -1,6 +1,4 @@
-## Requirements
-
-### Functional Requirements
+## Functional Requirements
 
 1. The application should allow users to view a list of active polls.
 2. Each poll should link to a detailed page displaying the question and available choices.
@@ -18,7 +16,7 @@
 14. The application should redirect users to a list of polls if they attempt to access an unpublished poll.
 15. The application should automatically test for unit and coverage.
 
-### Non-functional Requirements
+## Non-functional Requirements
 
 1. The application should be written in Python.
 2. The application should use the Django web framework.
