@@ -15,3 +15,23 @@ A workable web app that displays poll questions and allows visitors to select a 
 7. The administrator has the ability to add or modify poll questions and choices.
 
 ## Acceptance Criteria
+1. Display of Active Polls
+   * The application must show a list of the most recent active poll questions on the main page.
+   * Each poll question must link to a detailed page where the question and list of choices are displayed.
+
+2. Voting Functionality
+   * Visitors must be able to select a poll question from the list and cast their vote for one of the choices.
+   * Votes must be counted accurately and added to the total for each choice.
+   * After voting, visitors must see the updated total votes for each choice.
+
+3. Poll Visibility
+   * Each poll must have a publication date (start date) and be visible only on or after this date.
+   * Poll questions and responses should not be visible before the start date.
+
+4. Persistence of Results
+   * The application must retain poll results and user votes even if restarted.
+   * All poll data, including votes and choices, must be saved in a database and persist across restarts.
+
+5. Administration Features
+   * Administrators must be able to add new poll questions and choices.
+   * Administrators must be able to modify existing poll questions and choices.
