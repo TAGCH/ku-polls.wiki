@@ -32,10 +32,10 @@ The application will be designed for easy installation and use, making it a reli
 * Users will have the option to view the poll results in the form of graphs, making it easier to understand the data visually.
 
 ## Alternative Solutions
-There are other free and paid web-based applications for conducting polls and surveys as described in the [Background](#background).
+There are other free and paid web-based applications for conducting polls and surveys, as described in the [Background](#background).
 Two such products are:
 
-* Google Forms - has several types of survey items including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers), but cannot specify start/end dates.
+* Google Forms - has several types of survey items, including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers), but cannot specify start/end dates.
 
 * Survey Monkey - has several types of survey items and limits poll dates, but the free version has many limitations.
 
@@ -45,21 +45,21 @@ Two such products are:
 
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified, then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
 3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
 4. No responses or changes to a response are allowed after a poll's end date.
 5. Poll questions are not visible before a poll's starting date.
 6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
+7. Voting may be restricted to people with KU login.
 8. The application will be portable with a simple installation procedure.
 
 ## Optional Features For Staged Release
 
-These features will not be in the initial release, but may be added to future releases.
+These features will not be in the initial release but may be added to future releases.
 
-1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-2. Other poll item formats, such as linear scale (e.g. 1-5), ability to select multiple responses, or short answer poll questions.
+1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These dates are optional; if not specified, then a poll remains open indefinitely.
+2. Other poll item formats, such as linear scale (e.g., 1–5), ability to select multiple responses, or short answer poll questions.
 3. Use OAuth for authentication as an alternative to username and password.
 
 ## Features Not To Be Implemented
