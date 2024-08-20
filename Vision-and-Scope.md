@@ -28,7 +28,7 @@ The application will be designed for easy installation and use, making it a reli
 
 ## Additional Detail
 * The opening and closing dates for each poll/survey question are optional.  
-* A question is not visible to web visiters before the opening date, and responding or modifying an existing response is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
+* A question is not visible to web visitors before the opening date, and responding or modifying an existing response is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
 * Users will have the option to view the poll results in the form of graphs, making it easier to understand the data visually.
 
 ## Alternative Solutions
