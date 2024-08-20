@@ -37,7 +37,7 @@ Two such products are:
 
 * Google Forms - has several types of survey items including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers), but cannot specify start/end dates.
 
-* Survey Monkey - has several types of survey items and limit poll dates, but free version has many limitations.
+* Survey Monkey - has several types of survey items and limits poll dates, but the free version has many limitations.
 
 * Lucky Orange - provides real-time feedback and integrates with user behavior tools, but lacks advanced survey customization, has fewer question types, and requires a paid plan.
 
