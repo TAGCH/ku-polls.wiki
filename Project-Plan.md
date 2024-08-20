@@ -1,6 +1,6 @@
 ## Brief Description
 
-This project will produce a web application for conducting and managing polls. The application will allow users to view, vote on, and see results for polls. It will include features such as vote tracking, result visualization, and authentication. For detailed requirements and vision, refer to the Requirements & Vision documents.
+This project will produce a web application for conducting and managing polls. The application will allow users to view, vote on, and see poll results. It will include features such as vote tracking, result visualization, and authentication. For detailed requirements and vision, refer to the Requirements & Vision documents.
 
 ## Software Process
 
@@ -10,7 +10,7 @@ This project will produce a web application for conducting and managing polls. T
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+Development will use an iterative process with 4 iterations. Each iteration has a length of one week, starting on Monday and ending on Sunday.
 
 ## Project Documents
 
@@ -20,7 +20,7 @@ Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
 - [[Vision and Scope]] statement
-- Iteration Plan for each iteration
+- Iteration Plan for each Iteration
 - Summary of Retrospectives
 - Software design documents
 
@@ -43,11 +43,11 @@ Each iteration starts on Monday and ends on Sunday.
 - The application design is reviewed and revised (if needed) for new features to be added. 
 - The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
 - Tasks are defined and written in the Project Backlog on Github.
-- A Github *Task Board* for this iteration is created to track work in this iteration.
+- A Github *Task Board* for this iteration was created to track work in this iteration.
 - *Github Flow* is used to manage code. 
-  - For each iteration a new branch is created from `main` and work is committed to that branch.
-  - At the end of the iteration, after the work is tested a Pull Request is opened to initiate a final review.  
-  - When the work is satisfactory, the branch is merge into `main` and the Pull Request is closed. *Note: Github can do both of these in one click.*
+  - For each iteration, a new branch is created from `main` and work is committed to that branch.
+  - At the end of the iteration, after the work is tested, a pull request is opened to initiate a final review. 
+  - When the work is satisfactory, the branch is merged into `main` and the Pull Request is closed. *Note: Github can do both of these in one click.*
 - Defects and other issues are recorded in a Github *Issue Tracker*.
   - *Note: Github can automatically add Tasks to the issue tracker, too.*
 
