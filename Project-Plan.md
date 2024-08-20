@@ -75,7 +75,7 @@ Each iteration starts on Monday and ends on Sunday.
 * **Version Control**: Git and GitHub for source code repository, issue tracking, and automatic testing.
 * **Documentation**: GitHub Wiki for project documents.
 * **Project Management**: GitHub Project for backlog, task planning, and iteration work management.
-* **Code Editor**: Vim
+* **Code Editor**: Visual studio code.
 * **Testing Framework**: `unittest` for unit testing.
 * **Database**: Django's built-in database system (or specify another if applicable).
 * **Web Server**: Django's built-in development server (or specify another if applicable).
