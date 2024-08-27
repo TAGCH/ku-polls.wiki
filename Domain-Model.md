@@ -1,0 +1,1 @@
+This domain model represents the relationship between the question class and the choice class in iteration 1.
