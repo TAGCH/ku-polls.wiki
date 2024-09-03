@@ -8,7 +8,7 @@ The relationship is such that each choice is a response to a question. Multiple 
 ## Iteration 3 Domain Model
 
 - **Question**: Represents a survey or poll question.
-Relationship: One question can have multiple choices (one-to-many relationship).
+* Relationship: One question can have multiple choices (one-to-many relationship).
 - **Choice**: Represents a possible answer or option for a question.
 Relationship: Each choice can receive multiple votes (one-to-many relationship with Vote).
 - **Vote**: Represents a user's vote for a choice.
