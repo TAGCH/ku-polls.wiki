@@ -7,3 +7,4 @@ The relationship is such that each choice is a response to a question. Multiple 
 
 ## Iteration 3 Domain Model
 
+![Iteration 3 Domain Model](https://github.com/TAGCH/ku-polls/blob/main/class_diagram/Iteration%203%20Domain%20Model.png)
