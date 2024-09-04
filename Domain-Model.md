@@ -40,4 +40,4 @@ def votes(choice: Choice) -> int:
 ```
 The correct method directly leverages the database's ability to filter and count, which is much more efficient.
 
-![Iteration 3 Domain Model](https://github.com/TAGCH/ku-polls/blob/main/class_diagram/Iteration%203%20Domain%20Model.png)
+![Iteration 3 Domain Model](https://github.com/TAGCH/ku-polls/blob/main/class_diagram/Iteration%203%20Domain%20Model-fix.png)
